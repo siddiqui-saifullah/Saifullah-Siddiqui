@@ -5,23 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Projects | Saifullah Siddiqui</title>
-    <meta name="description" content="Selected full-stack, AI and web engineering projects by Saifullah Siddiqui, including Aivex, Ventara, Weather Now and University Finder.">
+    <meta name="description" content="Full-stack, AI, EdTech, and browser engineering work by Saifullah Siddiqui — including Aivex, Grawity (GIMS &amp; Classroom), BitsFlow, Ventara, and Weather Now.">
     <link rel="canonical" href="https://saifullahsiddiqui.com/projects">
     <meta name="author" content="Saifullah Siddiqui">
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="Projects | Saifullah Siddiqui">
-    <meta property="og:description" content="Selected full-stack, AI and web engineering projects by Saifullah Siddiqui.">
+    <meta property="og:description" content="Full-stack, AI, EdTech, and browser engineering work by Saifullah Siddiqui.">
     <meta property="og:image" content="https://saifullahsiddiqui.com/og-image-info.jpg">
     <meta property="og:url" content="https://saifullahsiddiqui.com/projects">
     <meta property="og:site_name" content="Saifullah Siddiqui">
     <meta name="theme-color" content="#050505">
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-    <link rel="manifest" href="/site.webmanifest">
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+    <link rel="icon" type="image/png" href="/favicon-96x96.png?v=2" sizes="96x96">
+    <link rel="manifest" href="/site.webmanifest?v=2">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+    <link rel="shortcut icon" href="/favicon.ico?v=2">
+    <meta name="apple-mobile-web-app-title" content="Saifullah Siddiqui" />
 
     <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js" defer></script>
     <link rel="stylesheet" href="../assets/css/projects.css">
@@ -48,28 +49,30 @@
     </script>
 </head>
 <body>
-    <div class="cursor-dot" aria-hidden="true"></div>
-    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="cursor-glow hidden" aria-hidden="true"></div>
 
     <a href="#main" class="skip-link">Skip to content</a>
 
     <header class="main-header">
         <div class="container">
-            <a href="/" class="logo">Saifullah Siddiqui</a>
+            <a href="/" class="logo" aria-label="Home — Saifullah Siddiqui">Saifullah Siddiqui</a>
             <nav class="main-nav" aria-label="Primary">
-                <a href="/#about">About</a>
-                <a href="/projects">Work</a>
+                <a href="/about">About</a>
+                <a href="/projects" aria-current="page">Work</a>
                 <a href="/#building">Building</a>
                 <a href="/#contact">Contact</a>
             </nav>
-            <a href="/#contact" class="contact-btn">Get in Touch</a>
+            <div class="header-external">
+                <a href="https://github.com/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
         </div>
     </header>
 
     <main class="container" id="main">
         <header class="page-hero">
             <h1>Projects</h1>
-            <p>Selected full-stack, AI and web engineering work — from a browser-based development platform to full-stack applications and focused experiments.</p>
+            <p>Selected full-stack, AI, EdTech, and browser engineering work — from a browser-based IDE and connected educational platforms to client-side utility tools.</p>
         </header>
 
         <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -78,156 +81,143 @@
 
         <h2 class="group-title">Flagship</h2>
         <div class="projects-grid">
-            <div class="project-card is-flagship">
+            <article class="project-card is-flagship">
                 <img src="../assets/images/project-aivex.webp" alt="Aivex browser-based development platform preview"
                      width="1920" height="1080" loading="lazy">
                 <div class="card-content">
+                    <span class="card-kicker">AI-Powered Browser IDE</span>
                     <h3>Aivex</h3>
                     <p>AI-powered browser-based development platform. Create, collaborate and interact with projects in the browser — real-time chat, WebContainer execution, JWT + Redis auth, and an integrated Gemini AI assistant, on a MERN architecture.</p>
-                    <p class="card-stack">MERN • Socket.io • WebContainers • Redis • JWT • Gemini AI</p>
+                    <p class="card-stack">MERN &middot; Socket.io &middot; WebContainers &middot; Redis &middot; JWT &middot; Gemini AI</p>
                     <div class="card-buttons">
                         <a href="/projects/aivex" class="btn btn-primary"><i data-feather="file-text"></i> Case Study</a>
-                        <a href="https://aivex.in/" class="btn btn-secondary" target="_blank" rel="noopener"><i data-feather="external-link"></i> Live</a>
-                        <a href="https://github.com/siddiqui-saifullah/Aivex" class="btn btn-secondary" target="_blank" rel="noopener"><i data-feather="github"></i> Code</a>
+                        <a href="https://aivex.in/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i data-feather="external-link"></i> Live</a>
+                        <a href="https://github.com/siddiqui-saifullah/Aivex" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i data-feather="github"></i> Code</a>
                     </div>
                 </div>
-            </div>
+            </article>
         </div>
 
-        <h2 class="group-title">Full-stack &amp; web engineering</h2>
+        <h2 class="group-title">Grawity Ecosystem</h2>
+        <div class="ecosystem-grid">
+            <article class="ecosystem-card">
+                <span class="card-kicker">Institute Operations</span>
+                <h3>GIMS</h3>
+                <p>Grawity Institute Management System — manages everyday administrative operations for coaching institutes and centers including admissions, student profiles, batches, attendance, and fee tracking.</p>
+                <p class="card-stack">Multi-Tenant Web Platform &middot; Operations &amp; Fee Workflows</p>
+                <div class="card-buttons">
+                    <a href="/projects/grawity" class="btn btn-primary"><i data-feather="file-text"></i> Overview</a>
+                    <a href="https://gims.grawity.in/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i data-feather="external-link"></i> Open GIMS</a>
+                </div>
+            </article>
+
+            <article class="ecosystem-card">
+                <span class="card-kicker">Learning &amp; Assessment</span>
+                <h3>Grawity Classroom</h3>
+                <p>Academic learning management and assessment platform synced directly with GIMS — handling courses, lessons, daily practice, tests, practical assignments, and rubric grading.</p>
+                <p class="card-stack">Synced with GIMS &middot; Assessments &amp; Rubric Grading</p>
+                <div class="card-buttons">
+                    <a href="/projects/grawity" class="btn btn-primary"><i data-feather="file-text"></i> Overview</a>
+                    <a href="https://classroom.grawity.in/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i data-feather="external-link"></i> Open Classroom</a>
+                </div>
+            </article>
+        </div>
+
+        <h2 class="group-title">Full-Stack &amp; Web Engineering</h2>
         <div class="projects-grid">
 
-            <div class="project-card">
+            <article class="project-card">
+                <img src="../assets/images/project-bitsflow.png" alt="BitsFlow by Grawity — browser utility workspace overview" width="1280" height="720" loading="lazy">
+                <div class="card-content">
+                    <span class="card-kicker">BitsFlow by Grawity</span>
+                    <h3>BitsFlow</h3>
+                    <p>Privacy-conscious browser utility workspace bringing together PDF, image, developer, text, archive, security, calculator, and productivity workflows executed directly inside the browser with no external server uploads.</p>
+                    <p class="card-stack">React 19 &middot; TypeScript &middot; Vite 6 &middot; Tailwind CSS v4 &middot; pdf-lib &middot; PWA</p>
+                    <div class="card-buttons">
+                        <a href="/projects/bitsflow" class="btn btn-primary"><i data-feather="file-text"></i> Case Study</a>
+                        <a href="https://github.com/siddiqui-saifullah/bitsflow" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i data-feather="github"></i> Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
                 <img src="../assets/images/project-ventara.webp" alt="Ventara accommodation platform preview" loading="lazy">
                 <div class="card-content">
+                    <span class="card-kicker">Full-Stack Web App</span>
                     <h3>Ventara</h3>
-                    <p>Full-stack accommodation platform with Passport.js authentication, Cloudinary image uploads, Joi validation, fuzzy search and Mapbox location integration.</p>
-                    <p class="card-stack">Node.js • Express • MongoDB • Cloudinary • Mapbox</p>
+                    <p>Full-stack accommodation platform with Passport.js authentication, Cloudinary image uploads, Joi validation, fuzzy search, and Mapbox location integration.</p>
+                    <p class="card-stack">Node.js &middot; Express &middot; MongoDB &middot; Cloudinary &middot; Mapbox</p>
                     <div class="card-buttons">
                         <a href="/projects/ventara" class="btn btn-primary"><i data-feather="file-text"></i> Case Study</a>
-                        <a href="https://ventara-5wuv.onrender.com" class="btn btn-secondary" target="_blank" rel="noopener"><i data-feather="external-link"></i> Live</a>
-                        <a href="https://github.com/siddiqui-saifullah/Ventara" class="btn btn-secondary" target="_blank" rel="noopener"><i data-feather="github"></i> Code</a>
+                        <a href="https://ventara-5wuv.onrender.com" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i data-feather="external-link"></i> Live</a>
+                        <a href="https://github.com/siddiqui-saifullah/Ventara" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i data-feather="github"></i> Code</a>
                     </div>
                 </div>
-            </div>
+            </article>
 
-            <div class="project-card">
+            <article class="project-card">
                 <img src="../assets/images/project-weather.webp" alt="Weather Now dashboard preview" width="1920" height="1080" loading="lazy">
                 <div class="card-content">
+                    <span class="card-kicker">React SPA</span>
                     <h3>Weather Now</h3>
                     <p>React single-page app with auto-geolocation and chained geocoding + weather API requests, built on Vite and Material UI.</p>
-                    <p class="card-stack">React • Vite • Material UI • OpenWeatherMap API</p>
+                    <p class="card-stack">React &middot; Vite &middot; Material UI &middot; OpenWeatherMap API</p>
                     <div class="card-buttons">
                         <a href="/projects/weather-now" class="btn btn-primary"><i data-feather="file-text"></i> Case Study</a>
-                        <a href="https://weather-now-here.vercel.app/" class="btn btn-secondary" target="_blank" rel="noopener"><i data-feather="external-link"></i> Live</a>
-                        <a href="https://github.com/siddiqui-saifullah/weather-app" class="btn btn-secondary" target="_blank" rel="noopener"><i data-feather="github"></i> Code</a>
+                        <a href="https://weather-now-here.vercel.app/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i data-feather="external-link"></i> Live</a>
+                        <a href="https://github.com/siddiqui-saifullah/weather-app" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i data-feather="github"></i> Code</a>
                     </div>
                 </div>
-            </div>
-
-            <div class="project-card">
-                <img src="../assets/images/project-university.webp" alt="University Finder search app preview" loading="lazy">
-                <div class="card-content">
-                    <h3>University Finder</h3>
-                    <p>Search application built on API integration to look up universities worldwide by name and country.</p>
-                    <p class="card-stack">JavaScript • REST API integration</p>
-                    <div class="card-buttons">
-                        <a href="/projects/university-finder" class="btn btn-primary"><i data-feather="file-text"></i> Case Study</a>
-                        <a href="http://saifullahsiddique.gt.tc/UniversityFinder/" target="_blank" rel="noopener" class="btn btn-secondary"><i data-feather="external-link"></i> Live</a>
-                        <a href="https://github.com/siddiqui-saifullah/University-Finder" target="_blank" rel="noopener" class="btn btn-secondary"><i data-feather="github"></i> Code</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <img src="../assets/images/project-instagram.webp" alt="Instagram Profile Viewer preview" loading="lazy">
-                <div class="card-content">
-                    <h3>Instagram Profile Viewer</h3>
-                    <p>Server-side rendered tool using Node.js and EJS to fetch and display public profile data from an external API.</p>
-                    <p class="card-stack">Node.js • Express • EJS</p>
-                    <div class="card-buttons">
-                        <a href="/projects/instagram-profile-viewer" class="btn btn-primary"><i data-feather="file-text"></i> Case Study</a>
-                        <a href="https://instagram-profile-viewer-oubw.onrender.com/" target="_blank" rel="noopener" class="btn btn-secondary"><i data-feather="external-link"></i> Live</a>
-                        <a href="https://github.com/siddiqui-saifullah/Instagram-Profile-Viewer/tree/for-source" target="_blank" rel="noopener" class="btn btn-secondary"><i data-feather="github"></i> Code</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <h2 class="group-title">Experiments &amp; fundamentals</h2>
-        <div class="projects-grid">
-
-            <div class="project-card">
-                <img src="../assets/images/project-simon.webp" alt="Simon Says game preview" loading="lazy">
-                <div class="card-content">
-                    <h3>Simon Says</h3>
-                    <p>Classic memory game in vanilla JavaScript — DOM manipulation, event handling and game-state logic.</p>
-                    <p class="card-stack">HTML • CSS • JavaScript</p>
-                    <div class="card-buttons">
-                        <a href="/projects/symon-say-game" class="btn btn-primary"><i data-feather="file-text"></i> Case Study</a>
-                        <a href="https://symon-says-six.vercel.app/" target="_blank" rel="noopener" class="btn btn-secondary"><i data-feather="external-link"></i> Live</a>
-                        <a href="https://github.com/siddiqui-saifullah/Symon-Says" target="_blank" rel="noopener" class="btn btn-secondary"><i data-feather="github"></i> Code</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <img src="../assets/images/project-TicTac.webp" alt="Tic-Tac-Toe game board preview" loading="lazy">
-                <div class="card-content">
-                    <h3>Tic-Tac-Toe</h3>
-                    <p>Responsive implementation of the classic game with win detection and a reset option.</p>
-                    <p class="card-stack">HTML • CSS • JavaScript</p>
-                    <div class="card-buttons">
-                        <a href="/projects/tic-tac-toe" class="btn btn-primary"><i data-feather="file-text"></i> Case Study</a>
-                        <a href="https://tic-tac-toe-gamee-one.vercel.app/" target="_blank" rel="noopener" class="btn btn-secondary"><i data-feather="external-link"></i> Live</a>
-                        <a href="https://github.com/siddiqui-saifullah/TicTacToe" target="_blank" rel="noopener" class="btn btn-secondary"><i data-feather="github"></i> Code</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <img src="../assets/images/project-spotify.webp" alt="Spotify UI clone preview" loading="lazy">
-                <div class="card-content">
-                    <h3>Spotify Clone</h3>
-                    <p>Static clone of the Spotify UI, focused on advanced HTML and CSS layout techniques.</p>
-                    <p class="card-stack">HTML • CSS</p>
-                    <div class="card-buttons">
-                        <a href="/projects/spotify-clone" class="btn btn-primary"><i data-feather="file-text"></i> Case Study</a>
-                        <a href="https://spotify-clone-safullah-siddiqui.vercel.app/" target="_blank" rel="noopener" class="btn btn-secondary"><i data-feather="external-link"></i> Live</a>
-                        <a href="https://github.com/siddiqui-saifullah/Spotify-clone" target="_blank" rel="noopener" class="btn btn-secondary"><i data-feather="github"></i> Code</a>
-                    </div>
-                </div>
-            </div>
+            </article>
         </div>
 
         <aside class="ecosystem-callout">
             <div>
-                <h2>Building: the Grawity ecosystem</h2>
-                <p>Alongside portfolio projects, I'm building <strong>Grawity</strong>, an education-technology initiative, with <strong>GIMS</strong> (Grawity Institute Management System) as a live product. These are separate properties.</p>
+                <h2>Grawity — Parent Brand &amp; Ecosystem</h2>
+                <p>Founded by Saifullah Siddiqui, <strong>Grawity</strong> builds education technology products (including GIMS, Classroom, and Aivex), browser utilities like <strong>BitsFlow</strong>, and custom client software solutions.</p>
             </div>
             <div class="ecosystem-callout-links">
-                <a href="https://www.grawity.in/" target="_blank" rel="noopener" class="btn btn-secondary"><i data-feather="external-link"></i> Grawity</a>
-                <a href="https://gims.grawity.in/" target="_blank" rel="noopener" class="btn btn-secondary"><i data-feather="external-link"></i> GIMS</a>
+                <a href="https://www.grawity.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i data-feather="external-link"></i> Visit Grawity</a>
+                <a href="/projects/grawity" class="btn btn-secondary"><i data-feather="file-text"></i> Ecosystem Overview</a>
             </div>
         </aside>
     </main>
 
-    <div class="final-link">
-        <a href="/" class="btn back">
-            <i data-feather="arrow-left"></i>
-            <span>Back To Home</span>
-        </a>
-    </div>
-
     <footer class="main-footer">
-        <div class="footer-links">
-            <a href="https://github.com/siddiqui-saifullah" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://www.linkedin.com/in/siddiqui-saifullah" target="_blank" rel="noopener">LinkedIn</a>
-            <a href="https://instagram.com/hey.itsaif" target="_blank" rel="noopener">Instagram</a>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <p class="footer-name">Saifullah Siddiqui</p>
+                    <p>Full-Stack Developer</p>
+                </div>
+                <nav class="footer-col" aria-label="Explore">
+                    <p class="footer-heading">Explore</p>
+                    <a href="/about">About</a>
+                    <a href="/projects">Work</a>
+                    <a href="/#building">Building</a>
+                    <a href="/#contact">Contact</a>
+                </nav>
+                <nav class="footer-col" aria-label="Products &amp; projects">
+                    <p class="footer-heading">Products &amp; Projects</p>
+                    <a href="/projects/aivex">Aivex</a>
+                    <a href="/projects/grawity">Grawity Ecosystem</a>
+                    <a href="/projects/bitsflow">BitsFlow</a>
+                    <a href="/projects/ventara">Ventara</a>
+                </nav>
+                <nav class="footer-col" aria-label="Connect">
+                    <p class="footer-heading">Connect</p>
+                    <a href="https://github.com/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://instagram.com/hey.itsaif" target="_blank" rel="noopener noreferrer">Instagram</a>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Saifullah Siddiqui</p>
+                <p class="footer-disclaimer">All rights reserved.</p>
+            </div>
         </div>
-        <p>&copy; 2026 Saifullah Siddiqui</p>
     </footer>
 
-    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/script.js" defer></script>
 </body>
 </html>

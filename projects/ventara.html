@@ -24,15 +24,13 @@
     <meta name="twitter:description" content="Explore a full-stack MERN-style (with EJS) web app featuring authentication, image uploads, and map integration.">
     <meta name="twitter:image" content="https://saifullahsiddiqui.com/assets/images/project-ventara.webp">
 
-    <!-- Browser Theme Color for Mobile -->
-    <meta name="theme-color" content="#14B8A6">
+    <meta name="theme-color" content="#050505">
 
-    <!-- Favicon & App Icons (Consolidated) -->
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-    <link rel="manifest" href="/site.webmanifest">
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+    <link rel="icon" type="image/png" href="/favicon-96x96.png?v=2" sizes="96x96">
+    <link rel="manifest" href="/site.webmanifest?v=2">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+    <link rel="shortcut icon" href="/favicon.ico?v=2">
     <meta name="apple-mobile-web-app-title" content="Saifullah Siddiqui" />
 
     <!-- Icons -->
@@ -76,23 +74,23 @@
     </script>
 </head>
 <body>
-    <!-- Custom Cursor -->
-    <div class="cursor-dot" aria-hidden="true"></div>
-    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="cursor-glow hidden" aria-hidden="true"></div>
 
     <a href="#main" class="skip-link">Skip to content</a>
 
-    <!-- Main Header -->
     <header class="main-header">
-        <div class="header-content">
-            <a href="/" class="logo">Saifullah Siddiqui</a>
+        <div class="container">
+            <a href="/" class="logo" aria-label="Home — Saifullah Siddiqui">Saifullah Siddiqui</a>
             <nav class="main-nav" aria-label="Primary">
-                <a href="/#about">About</a>
-                <a href="/projects">Work</a>
+                <a href="/about">About</a>
+                <a href="/projects" aria-current="page">Work</a>
                 <a href="/#building">Building</a>
                 <a href="/#contact">Contact</a>
             </nav>
-            <a href="/#contact" class="contact-btn">Get in Touch</a>
+            <div class="header-external">
+                <a href="https://github.com/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
         </div>
     </header>
 
@@ -127,11 +125,11 @@
         <section class="project-section" id="features">
             <h2>Core Features</h2>
             <ul class="feature-list">
-                <li><strong>Authentication & Security:</strong> Secure user registration and login using Passport.js. Passwords are salted and hashed, and persistent sessions are managed with `connect-mongo`.</li>
-                <li><strong>Cloud Image Management:</strong> `Multer` handles form uploads, while `Cloudinary` provides cloud-based storage, optimization, and delivery of all listing images.</li>
-                <li><strong>Database & Validation:</strong> Built on MongoDB with Mongoose for schema definition. `Joi` is used for server-side validation to ensure all data is secure and structured.</li>
-                <li><strong>Search & Filtering:</strong> Smart fuzzy search implemented with `Fuse.js` for case-insensitive queries, alongside category filters to enhance discovery.</li>
-                <li><strong>Interactive Maps:</strong> `Mapbox SDK` integration visualizes the location of each listing, providing essential context to users.</li>
+                <li><strong>Authentication &amp; Security:</strong> Secure user registration and login using Passport.js. Passwords are salted and hashed, and persistent sessions are managed with <code>connect-mongo</code>.</li>
+                <li><strong>Cloud Image Management:</strong> <code>Multer</code> handles form uploads, while <code>Cloudinary</code> provides cloud-based storage, optimization, and delivery of all listing images.</li>
+                <li><strong>Database &amp; Validation:</strong> Built on MongoDB with Mongoose for schema definition. <code>Joi</code> is used for server-side validation to ensure all data is secure and structured.</li>
+                <li><strong>Search &amp; Filtering:</strong> Smart fuzzy search implemented with <code>Fuse.js</code> for case-insensitive queries, alongside category filters to enhance discovery.</li>
+                <li><strong>Interactive Maps:</strong> <code>Mapbox SDK</code> integration visualizes the location of each listing, providing essential context to users.</li>
                 <li><strong>Dynamic CRUD Operations:</strong> Users have full control to Create, Read, Update, and Delete their own listings, including image uploads and real-time form validation.</li>
             </ul>
         </section>
@@ -216,27 +214,49 @@ router.post(
         </section>
         
         <div class="page-navigation-links">
-             <a href="/projects/" class="link-left"><i data-feather="arrow-left"></i> All Projects</a>
+             <a href="/projects" class="link-left"><i data-feather="arrow-left"></i> All Projects</a>
              <a href="/" class="link-right">Back to Home <i data-feather="home"></i></a>
         </div>
     </main>
 
-    <!-- Main Footer -->
     <footer class="main-footer">
-        <div class="footer-links">
-            <a href="https://github.com/siddiqui-saifullah" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://www.linkedin.com/in/siddiqui-saifullah" target="_blank" rel="noopener">LinkedIn</a>
-            <a href="https://instagram.com/hey.itsaif" target="_blank" rel="noopener">Instagram</a>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <p class="footer-name">Saifullah Siddiqui</p>
+                    <p>Full-Stack Developer</p>
+                </div>
+                <nav class="footer-col" aria-label="Explore">
+                    <p class="footer-heading">Explore</p>
+                    <a href="/about">About</a>
+                    <a href="/projects">Work</a>
+                    <a href="/#building">Building</a>
+                    <a href="/#contact">Contact</a>
+                </nav>
+                <nav class="footer-col" aria-label="Products &amp; projects">
+                    <p class="footer-heading">Products &amp; Projects</p>
+                    <a href="/projects/aivex">Aivex</a>
+                    <a href="/projects/grawity">Grawity Ecosystem</a>
+                    <a href="/projects/bitsflow">BitsFlow</a>
+                    <a href="/projects/ventara">Ventara</a>
+                </nav>
+                <nav class="footer-col" aria-label="Connect">
+                    <p class="footer-heading">Connect</p>
+                    <a href="https://github.com/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://instagram.com/hey.itsaif" target="_blank" rel="noopener noreferrer">Instagram</a>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Saifullah Siddiqui</p>
+                <p class="footer-disclaimer">All rights reserved.</p>
+            </div>
         </div>
-        <p>&copy; 2026 Saifullah Siddiqui</p>
     </footer>
 
-    <!-- Main JS file for cursor and header effects -->
-    <script src="../assets/js/script.js"></script>
-    <!-- Prism.js for Code Highlighting -->
+    <script src="../assets/js/script.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
-    <!-- Script for Copy to Clipboard Functionality -->
     <script src="../assets/js/copycode.js"></script>
 </body>
 </html>

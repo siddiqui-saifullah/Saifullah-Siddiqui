@@ -1,70 +1,51 @@
 document.addEventListener('DOMContentLoaded', () => {
-
     // --- 1. HEADER SCROLL EFFECT ---
     const header = document.querySelector('.main-header');
-    // Check if header exists on the page before adding scroll listener
     if (header) {
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 50) {
-                header.classList.add('scrolled');
-            } else {
-                header.classList.remove('scrolled');
-            }
-        });
+        const onScroll = () => {
+            header.classList.toggle('scrolled', window.scrollY > 50);
+        };
+        onScroll();
+        window.addEventListener('scroll', onScroll, { passive: true });
     }
 
-    // --- 2. CUSTOM CURSOR LOGIC ---
-    const cursorDot = document.querySelector('.cursor-dot');
+    // --- 2. SUBTLE AMBIENT CURSOR GLOW (fine-pointer desktop only) ---
+    const isFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const cursorGlow = document.querySelector('.cursor-glow');
 
-    // Check if cursor elements exist
-    if (cursorDot && cursorGlow) {
-        window.addEventListener('mousemove', e => {
-            const posX = e.clientX;
-            const posY = e.clientY;
+    if (cursorGlow && isFinePointer && !prefersReducedMotion) {
+        document.addEventListener('mousemove', e => {
+            cursorGlow.style.left = `${e.clientX}px`;
+            cursorGlow.style.top = `${e.clientY}px`;
+            cursorGlow.classList.remove('hidden');
+        }, { passive: true });
 
-            cursorDot.style.left = `${posX}px`;
-            cursorDot.style.top = `${posY}px`;
-            
-            cursorGlow.style.left = `${posX}px`;
-            cursorGlow.style.top = `${posY}px`;
+        document.addEventListener('mouseleave', () => {
+            cursorGlow.classList.add('hidden');
         });
+    } else if (cursorGlow) {
+        cursorGlow.style.display = 'none';
     }
 
-    // --- 3. CURSOR HIDE/SHOW ON INTERACTIVE ELEMENTS ---
-    const interactiveElements = document.querySelectorAll('a, button, .contact-btn');
-
-    interactiveElements.forEach(el => {
-        el.addEventListener('mouseenter', () => {
-            if (cursorDot && cursorGlow) {
-                cursorDot.classList.add('hidden');
-                cursorGlow.classList.add('hidden');
-            }
-        });
-        el.addEventListener('mouseleave', () => {
-            if (cursorDot && cursorGlow) {
-                cursorDot.classList.remove('hidden');
-                cursorGlow.classList.remove('hidden');
-            }
-        });
-    });
-
-    // --- 4. PROJECT PREVIEW HOVER EFFECT (for homepage) ---
-    const projectItems = document.querySelectorAll('.project-item');
+    // --- 3. PROJECT PREVIEW HOVER EFFECT (homepage) ---
+    const projectItems = document.querySelectorAll('.project-item[data-image]');
     const projectPreview = document.querySelector('.project-preview');
 
-    if (projectPreview) {
+    if (projectPreview && isFinePointer) {
         document.addEventListener('mouseleave', () => {
             projectPreview.classList.remove('visible');
         });
 
         projectItems.forEach(item => {
             const previewImage = item.dataset.image;
+            if (!previewImage) return;
 
             item.addEventListener('mousemove', e => {
-                projectPreview.src = previewImage;
+                if (projectPreview.getAttribute('src') !== previewImage) {
+                    projectPreview.src = previewImage;
+                }
                 projectPreview.classList.add('visible');
-                
                 projectPreview.style.left = `${e.clientX}px`;
                 projectPreview.style.top = `${e.clientY}px`;
             });
@@ -75,10 +56,8 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // --- 5. INITIALIZE FEATHER ICONS ---
-    // This will find all data-feather attributes and replace them with SVG icons
+    // --- 4. INITIALIZE FEATHER ICONS ---
     if (typeof feather !== 'undefined') {
         feather.replace();
     }
 });
-

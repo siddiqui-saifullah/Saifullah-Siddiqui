@@ -1,14 +1,25 @@
-/* --- Root Variables & Global Styles (from main theme) --- */
+/* ==========================================================================
+   PROJECTS INDEX — unified with index.css design tokens
+   ========================================================================== */
+
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
 :root {
     --bg-color: #050505;
-    --surface-color: #111111;
-    --border-color: rgba(255, 255, 255, 0.1);
-    --primary-text: #EAEAEA;
-    --secondary-text: #888888;
-    --accent-color: #14B8A6; /* Main theme's Teal */
+    --surface-color: #0e0e0e;
+    --surface-raised: #141414;
+    --border-color: rgba(255, 255, 255, 0.08);
+    --border-strong: rgba(255, 255, 255, 0.14);
+    --primary-text: #ECECEC;
+    --secondary-text: #8A8A8A;
+    --accent-color: #14B8A6;
+    --accent-hover: #10A08F;
+    --accent-soft: rgba(20, 184, 166, 0.12);
     --accent-glow: rgba(20, 184, 166, 0.3);
+
+    --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --transition-fast: 0.2s ease;
+    --transition-medium: 0.3s ease;
 }
 
 * {
@@ -19,279 +30,28 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
 }
 
 body {
     background-color: var(--bg-color);
     color: var(--primary-text);
-    font-family: 'Inter', sans-serif;
-    cursor: none;
-    line-height: 1.7;
+    font-family: var(--font-primary);
+    line-height: 1.75;
     -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
 }
 
-/* --- Main Reusable Components (from main theme) --- */
+img { max-width: 100%; display: block; }
+a, button { cursor: pointer; color: inherit; text-decoration: none; }
+
 .container {
-    max-width: 1100px;
+    max-width: 1080px;
     margin: 0 auto;
-    /* --- [FIX] Adjusted padding for consistency --- */
     padding: 0 2rem;
 }
 
-/* --- [FIX] Updated the entire header section for a thinner design and shrink effect --- */
-.main-header {
-    padding: 1.2rem 0; /* Thinner by default */
-    position: fixed;
-    width: 100%;
-    z-index: 100;
-    transition: padding 0.3s ease, background-color 0.3s ease, backdrop-filter 0.3s ease;
-    border-bottom: 1px solid transparent; /* Prevents content jump */
-}
-
-.main-header.scrolled {
-    padding: 0.6rem 0; /* Even thinner on scroll */
-    background-color: rgba(5, 5, 5, 0.8);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--border-color);
-}
-
-/* --- [FIX] Changed .header-content to .container to match your HTML --- */
-.main-header .container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo {
-    font-size: 1.25rem;
-    font-weight: 700;
-    text-decoration: none;
-    color: var(--primary-text);
-    transition: font-size 0.3s ease; /* Added transition for shrinking */
-}
-
-/* --- [ADD] Rule to shrink the logo on scroll --- */
-.main-header.scrolled .logo {
-    font-size: 1.1rem;
-}
-
-.contact-btn {
-    background: var(--surface-color);
-    border: 1px solid var(--border-color);
-    padding: 0.6rem 1.2rem;
-    border-radius: 99px;
-    text-decoration: none;
-    color: var(--primary-text);
-    font-weight: 500;
-    /* Added padding and font-size to the transition for shrinking */
-    transition: background 0.2s ease, color 0.2s ease, padding 0.3s ease, font-size 0.3s ease;
-}
-
-/* --- [ADD] Rule to shrink the button on scroll --- */
-.main-header.scrolled .contact-btn {
-    padding: 0.5rem 1rem;
-    font-size: 0.9rem;
-}
-
-.contact-btn:hover {
-    background: var(--accent-color);
-    color: var(--bg-color);
-}
-
-/* go back link */
-.final-link {
-    text-align: center;
-    margin-top: 4rem;
-    display: flex;
-    justify-content: center;
-}
-
-.final-link a {
-    display: flex;
-    align-items: center;
-    width: max-content;
-    color: var(--secondary-text);
-    transition: color 0.3s ease, transform 0.3s ease;
-}
-
-.final-link a:hover {
-    color: var(--primary-text);
-    transform: translateX(10px); /* moves the whole link */
-}
-
-
-.main-footer {
-    padding: 4rem 2rem 2rem 2rem; /* Adjusted padding */
-    text-align: center;
-    border-top: 1px solid var(--border-color);
-    margin-top: 4rem;
-}
-
-.footer-links {
-    display: flex;
-    justify-content: center;
-    gap: 1.5rem;
-    margin-bottom: 1rem;
-}
-
-.footer-links a {
-    text-decoration: none;
-    color: var(--secondary-text);
-    font-weight: 500;
-    transition: color 0.2s ease;
-}
-
-.footer-links a:hover {
-    color: var(--accent-color);
-}
-
-/* --- Custom Cursor (from main theme) --- */
-.cursor-dot, .cursor-glow {
-    position: fixed; top: 0; left: 0;
-    transform: translate(-50%, -50%);
-    border-radius: 50%; pointer-events: none; z-index: 9999;
-    transition: transform 0.2s ease-out, opacity 0.3s ease;
-}
-.cursor-dot { width: 8px; height: 8px; background-color: var(--accent-color); }
-.cursor-glow { width: 40px; height: 40px; background-image: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%); }
-.cursor-dot.hidden, .cursor-glow.hidden { opacity: 0; }
-
-/* --- Projects Page Specific Styles --- */
-.page-hero {
-    text-align: center;
-    padding: 8rem 0 3rem 0;
-    border-bottom: 1px solid var(--border-color);
-    margin-bottom: 4rem;
-}
-
-.page-hero h1 {
-    font-size: 3rem;
-    font-weight: 800;
-    margin-bottom: 1rem;
-    background: linear-gradient(90deg, #fff, rgba(255, 255, 255, 0.6));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
-
-.page-hero p {
-    font-size: 1.25rem;
-    color: var(--secondary-text);
-    max-width: 600px;
-    margin: 0 auto;
-}
-
-/* The .container around projects-grid needs padding */
-main.container {
-    padding-top: 2rem;
-    padding-bottom: 2rem;
-}
-
-.projects-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-    gap: 2rem;
-}
-
-.project-card {
-    background-color: var(--surface-color);
-    border: 1px solid var(--border-color);
-    border-radius: 1rem;
-    overflow: hidden;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    display: flex;
-    flex-direction: column;
-}
-
-.project-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
-}
-
-.project-card img {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
-    border-bottom: 1px solid var(--border-color);
-}
-
-.card-content {
-    padding: 1.5rem;
-    flex-grow: 1;
-    display: flex;
-    flex-direction: column;
-}
-
-.card-content h3 {
-    font-size: 1.5rem;
-    margin-bottom: 0.5rem;
-}
-
-.card-content p {
-    color: var(--secondary-text);
-    font-size: 1rem;
-    margin-bottom: 1.5rem;
-    flex-grow: 1;
-}
-
-/* --- Button Styles --- */
-.card-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-top: auto; /* Pushes buttons to the bottom */
-}
-
-.btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    padding: 0.6rem 1rem;
-    text-decoration: none;
-    border-radius: 8px;
-    font-weight: 500;
-    transition: all 0.2s ease;
-    border: 1px solid transparent;
-    font-size: 0.9rem;
-}
-
-.btn i {
-    width: 16px;
-    height: 16px;
-}
-
-.btn-primary {
-    background-color: var(--accent-color);
-    color: var(--bg-color);
-    font-weight: 600;
-}
-
-.btn-primary:hover {
-    background-color: #10a08f;
-    transform: translateY(-2px);
-}
-
-.btn-secondary {
-    background-color: transparent;
-    color: var(--secondary-text);
-    border-color: var(--border-color);
-}
-
-.btn-secondary:hover {
-    background-color: var(--surface-color);
-    color: var(--primary-text);
-    border-color: var(--accent-color);
-}
-
-/* For disabled buttons on upcoming projects */
-.btn.disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-    pointer-events: none;
-}
-
-/* --- Skip link --- */
+/* Skip link & focus */
 .skip-link {
     position: absolute;
     left: -999px;
@@ -308,50 +68,183 @@ main.container {
 :focus-visible {
     outline: 2px solid var(--accent-color);
     outline-offset: 3px;
+    border-radius: 2px;
 }
 
-/* --- Header nav --- */
+/* Subtle ambient cursor glow */
+.cursor-dot { display: none; }
+.cursor-glow {
+    position: fixed;
+    top: 0; left: 0;
+    width: 260px; height: 260px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 1;
+    background-image: radial-gradient(circle, rgba(20, 184, 166, 0.08) 0%, transparent 70%);
+    transition: opacity var(--transition-medium);
+}
+.cursor-glow.hidden { opacity: 0; }
+
+/* Unified Header */
+.main-header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid transparent;
+    transition: background-color var(--transition-medium), backdrop-filter var(--transition-medium), padding var(--transition-medium), border-color var(--transition-medium);
+}
+.main-header.scrolled {
+    background-color: rgba(5, 5, 5, 0.72);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 0.9rem 0;
+    border-bottom-color: var(--border-color);
+}
+.main-header .container {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+.logo {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+}
 .main-nav {
     display: flex;
-    gap: 2rem;
+    gap: 2.25rem;
     margin-left: auto;
-    margin-right: 1.5rem;
 }
 .main-nav a {
-    font-size: 0.95rem;
+    font-size: 0.92rem;
     font-weight: 500;
     color: var(--secondary-text);
-    text-decoration: none;
-    transition: color 0.2s ease;
+    transition: color var(--transition-fast);
 }
-.main-nav a:hover { color: var(--primary-text); }
+.main-nav a:hover,
+.main-nav a[aria-current="page"] { color: var(--primary-text); }
 
-@media (max-width: 820px) {
-    .main-nav { display: none; }
+.header-external {
+    display: flex;
+    gap: 1.25rem;
+    padding-left: 1.5rem;
+    border-left: 1px solid var(--border-color);
+}
+.header-external a {
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--secondary-text);
+    transition: color var(--transition-fast);
+}
+.header-external a:hover { color: var(--accent-color); }
+
+/* Page Hero */
+.page-hero {
+    text-align: center;
+    padding: 8.5rem 0 3rem;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 2rem;
+}
+.page-hero h1 {
+    font-size: clamp(2.4rem, 5vw, 3.4rem);
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    margin-bottom: 1rem;
+    background: linear-gradient(92deg, #fff, rgba(255, 255, 255, 0.55));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.page-hero p {
+    font-size: 1.1rem;
+    color: var(--secondary-text);
+    max-width: 620px;
+    margin: 0 auto;
 }
 
-/* --- Breadcrumb --- */
+/* Breadcrumb */
 .breadcrumb {
     font-size: 0.85rem;
     color: var(--secondary-text);
     margin-bottom: 2.5rem;
 }
-.breadcrumb a { color: var(--secondary-text); text-decoration: none; }
+.breadcrumb a { color: var(--secondary-text); }
 .breadcrumb a:hover { color: var(--accent-color); }
 .breadcrumb span[aria-current] { color: var(--primary-text); }
 
-/* --- Project group headings --- */
+main.container {
+    padding-bottom: 5rem;
+}
+
+/* Group headings */
 .group-title {
-    font-size: 0.85rem;
+    font-size: 0.78rem;
     font-weight: 600;
-    letter-spacing: 0.14em;
+    letter-spacing: 0.18em;
     text-transform: uppercase;
     color: var(--secondary-text);
-    margin: 3.5rem 0 1.5rem;
+    margin: 4rem 0 1.5rem;
 }
 .group-title:first-of-type { margin-top: 0; }
 
-/* --- Card stack line --- */
+/* Projects Grid & Cards */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 1.75rem;
+}
+
+.project-card {
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: transform var(--transition-medium), border-color var(--transition-medium);
+    display: flex;
+    flex-direction: column;
+}
+.project-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--border-strong);
+}
+
+.project-card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.card-content {
+    padding: 1.5rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+.card-kicker {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent-color);
+    margin-bottom: 0.45rem;
+}
+.card-content h3 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 0.5rem;
+}
+.card-content p {
+    color: var(--secondary-text);
+    font-size: 0.94rem;
+    margin-bottom: 1.25rem;
+    flex-grow: 1;
+}
 .card-stack {
     font-size: 0.8rem !important;
     color: var(--secondary-text);
@@ -360,41 +253,165 @@ main.container {
     flex-grow: 0 !important;
 }
 
-/* --- Flagship card spans full width --- */
+/* Flagship card spans full width */
 .project-card.is-flagship {
     grid-column: 1 / -1;
 }
-@media (min-width: 800px) {
+@media (min-width: 820px) {
     .project-card.is-flagship {
         flex-direction: row;
     }
     .project-card.is-flagship img {
-        width: 45%;
-        height: auto;
+        width: 46%;
+        aspect-ratio: auto;
         border-bottom: none;
         border-right: 1px solid var(--border-color);
     }
 }
 
-/* --- Image fallback when a screenshot is missing --- */
-.project-card img.img-fallback {
-    background: linear-gradient(135deg, #0d1a19, #0a0a0a);
-    object-fit: contain;
+/* Ecosystem Grid (Grawity products) */
+.ecosystem-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.75rem;
 }
-
-/* --- Grawity ecosystem callout --- */
-.ecosystem-callout {
-    margin-top: 4rem;
-    padding: 2rem;
+.ecosystem-card {
+    background: linear-gradient(160deg, var(--surface-raised), var(--surface-color));
     border: 1px solid var(--border-color);
     border-radius: 1rem;
-    background: linear-gradient(135deg, #161616, #111111);
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    transition: transform var(--transition-medium), border-color var(--transition-medium);
+}
+.ecosystem-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--border-strong);
+}
+.ecosystem-card h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+.ecosystem-card p {
+    color: var(--secondary-text);
+    font-size: 0.94rem;
+    margin-bottom: 1.25rem;
+    flex-grow: 1;
+}
+
+/* Buttons */
+.card-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: auto;
+}
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 0.58rem 1.05rem;
+    border-radius: 99px;
+    font-weight: 500;
+    font-size: 0.86rem;
+    border: 1px solid var(--border-strong);
+    transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+.btn i, .btn svg { width: 15px; height: 15px; }
+.btn-primary {
+    background-color: var(--accent-color);
+    color: #04211e;
+    border-color: var(--accent-color);
+    font-weight: 600;
+}
+.btn-primary:hover {
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+}
+.btn-secondary {
+    background-color: transparent;
+    color: var(--primary-text);
+}
+.btn-secondary:hover {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+}
+
+/* Grawity callout */
+.ecosystem-callout {
+    margin-top: 4rem;
+    padding: 2.25rem;
+    border: 1px solid var(--border-color);
+    border-radius: 1.25rem;
+    background:
+        radial-gradient(120% 140% at 0% 0%, var(--accent-soft) 0%, transparent 55%),
+        linear-gradient(160deg, var(--surface-raised), var(--surface-color));
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 1.5rem;
     flex-wrap: wrap;
 }
-.ecosystem-callout h2 { font-size: 1.3rem; margin-bottom: 0.5rem; }
-.ecosystem-callout p { color: var(--secondary-text); max-width: 60ch; }
+.ecosystem-callout h2 { font-size: 1.3rem; margin-bottom: 0.45rem; }
+.ecosystem-callout p { color: var(--secondary-text); max-width: 60ch; font-size: 0.95rem; }
 .ecosystem-callout-links { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+
+/* Unified Footer */
+.main-footer {
+    padding: 5rem 0 2.5rem;
+    border-top: 1px solid var(--border-color);
+}
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 2.5rem;
+    margin-bottom: 3.5rem;
+}
+.footer-name { font-weight: 700; color: var(--primary-text); }
+.footer-brand p:last-child { color: var(--secondary-text); font-size: 0.88rem; }
+.footer-col { display: flex; flex-direction: column; gap: 0.65rem; }
+.footer-heading {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--secondary-text);
+    margin-bottom: 0.35rem;
+}
+.footer-col a {
+    font-size: 0.88rem;
+    color: var(--secondary-text);
+    transition: color var(--transition-fast);
+}
+.footer-col a:hover { color: var(--accent-color); }
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border-color);
+    font-size: 0.8rem;
+    color: var(--secondary-text);
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 860px) {
+    .header-external { display: none; }
+    .main-nav { gap: 1.4rem; }
+}
+@media (max-width: 768px) {
+    .container { padding: 0 1.25rem; }
+    .cursor-dot, .cursor-glow { display: none; }
+    .footer-grid { grid-template-columns: 1fr; gap: 1.75rem; }
+    .footer-bottom { flex-direction: column; }
+}
+@media (max-width: 520px) {
+    .main-header .container { flex-wrap: wrap; gap: 0.65rem 1rem; }
+    .main-nav { margin-left: 0; width: 100%; gap: 1.25rem; padding-top: 0.25rem; }
+}

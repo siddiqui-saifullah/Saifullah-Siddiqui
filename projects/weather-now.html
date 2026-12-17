@@ -20,13 +20,13 @@
     <meta name="twitter:description" content="A responsive weather dashboard featuring geolocation, dual-API integration, and a modern Material UI design.">
     <meta name="twitter:image" content="https://saifullahsiddiqui.com/assets/images/project-weather.webp">
 
-    <meta name="theme-color" content="#14B8A6">
+    <meta name="theme-color" content="#050505">
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-    <link rel="manifest" href="/site.webmanifest">
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+    <link rel="icon" type="image/png" href="/favicon-96x96.png?v=2" sizes="96x96">
+    <link rel="manifest" href="/site.webmanifest?v=2">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+    <link rel="shortcut icon" href="/favicon.ico?v=2">
     <meta name="apple-mobile-web-app-title" content="Saifullah Siddiqui" />
 
     <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js" defer></script>
@@ -67,21 +67,23 @@
     </script>
 </head>
 <body>
-    <div class="cursor-dot" aria-hidden="true"></div>
-    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="cursor-glow hidden" aria-hidden="true"></div>
 
     <a href="#main" class="skip-link">Skip to content</a>
 
     <header class="main-header">
-        <div class="header-content">
-            <a href="/" class="logo">Saifullah Siddiqui</a>
+        <div class="container">
+            <a href="/" class="logo" aria-label="Home — Saifullah Siddiqui">Saifullah Siddiqui</a>
             <nav class="main-nav" aria-label="Primary">
-                <a href="/#about">About</a>
-                <a href="/projects">Work</a>
+                <a href="/about">About</a>
+                <a href="/projects" aria-current="page">Work</a>
                 <a href="/#building">Building</a>
                 <a href="/#contact">Contact</a>
             </nav>
-            <a href="/#contact" class="contact-btn">Get in Touch</a>
+            <div class="header-external">
+                <a href="https://github.com/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
         </div>
     </header>
 
@@ -119,7 +121,7 @@
             <ul class="feature-list">
                 <li><strong>Auto-Geolocation:</strong> Automatically detects the user's location on startup using the browser's Geolocation API to display local weather instantly.</li>
                 <li><strong>Dual-API Integration:</strong> Combines Nominatim (OpenStreetMap) for precise coordinate lookup with OpenWeatherMap for climate data.</li>
-                <li><strong>Material UI Design:</strong> Utilizes `@mui/material` components like Cards and Typography for a polished, accessible, and responsive UI.</li>
+                <li><strong>Material UI Design:</strong> Utilizes <code>@mui/material</code> components like Cards and Typography for a polished, accessible, and responsive UI.</li>
                 <li><strong>Detailed Metrics:</strong> Displays temperature, humidity, visibility, wind speed, sunrise/sunset times, and "feels like" temperature.</li>
                 <li><strong>Robust Error Handling:</strong> Gracefully manages invalid city names and network errors with user-friendly feedback.</li>
             </ul>
@@ -127,7 +129,7 @@
 
         <section class="project-section" id="logic">
             <h2>The Logic: Chained API Requests</h2>
-            <p>A key challenge in weather apps is converting a city name into coordinates before fetching weather data. This logic demonstrates how I chained two asynchronous requests: first to `Nominatim` to get the latitude/longitude, and then to `OpenWeatherMap` for the actual data, all while managing loading states.</p>
+            <p>A key challenge in weather apps is converting a city name into coordinates before fetching weather data. This logic demonstrates how I chained two asynchronous requests: first to <code>Nominatim</code> to get the latitude/longitude, and then to <code>OpenWeatherMap</code> for the actual data, all while managing loading states.</p>
             
             <div class="code-block-wrapper">
                 <button class="copy-code-btn" title="Copy Code">
@@ -195,25 +197,51 @@ const handleGetWeather = async(city) => {
 
         <section class="project-section" id="learning">
             <h2>Learning Outcomes</h2>
-            <p>Building Weather Now provided deep insights into handling asynchronous JavaScript and chaining multiple API requests. I learned to effectively use `useEffect` for triggering initial data fetches based on user location and `useState` for managing complex data objects. Implementing Material UI taught me the importance of using a design system for consistent theming and responsiveness across devices.</p>
+            <p>Building Weather Now provided deep insights into handling asynchronous JavaScript and chaining multiple API requests. I learned to effectively use <code>useEffect</code> for triggering initial data fetches based on user location and <code>useState</code> for managing complex data objects. Implementing Material UI taught me the importance of using a design system for consistent theming and responsiveness across devices.</p>
         </section>
         
         <div class="page-navigation-links">
-             <a href="/projects/" class="link-left"><i data-feather="arrow-left"></i> All Projects</a>
+             <a href="/projects" class="link-left"><i data-feather="arrow-left"></i> All Projects</a>
              <a href="/" class="link-right">Back to Home <i data-feather="home"></i></a>
         </div>
     </main>
 
     <footer class="main-footer">
-        <div class="footer-links">
-            <a href="https://github.com/siddiqui-saifullah" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://www.linkedin.com/in/siddiqui-saifullah" target="_blank" rel="noopener">LinkedIn</a>
-            <a href="https://instagram.com/hey.itsaif" target="_blank" rel="noopener">Instagram</a>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <p class="footer-name">Saifullah Siddiqui</p>
+                    <p>Full-Stack Developer</p>
+                </div>
+                <nav class="footer-col" aria-label="Explore">
+                    <p class="footer-heading">Explore</p>
+                    <a href="/about">About</a>
+                    <a href="/projects">Work</a>
+                    <a href="/#building">Building</a>
+                    <a href="/#contact">Contact</a>
+                </nav>
+                <nav class="footer-col" aria-label="Products &amp; projects">
+                    <p class="footer-heading">Products &amp; Projects</p>
+                    <a href="/projects/aivex">Aivex</a>
+                    <a href="/projects/grawity">Grawity Ecosystem</a>
+                    <a href="/projects/bitsflow">BitsFlow</a>
+                    <a href="/projects/ventara">Ventara</a>
+                </nav>
+                <nav class="footer-col" aria-label="Connect">
+                    <p class="footer-heading">Connect</p>
+                    <a href="https://github.com/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://instagram.com/hey.itsaif" target="_blank" rel="noopener noreferrer">Instagram</a>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Saifullah Siddiqui</p>
+                <p class="footer-disclaimer">All rights reserved.</p>
+            </div>
         </div>
-        <p>&copy; 2026 Saifullah Siddiqui</p>
     </footer>
 
-    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/script.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
     <script src="../assets/js/copycode.js"></script>
