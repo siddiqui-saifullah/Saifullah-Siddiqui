@@ -6,6 +6,7 @@
 
     <title>BitsFlow | Privacy-First Browser Utility Workspace | Saifullah Siddiqui</title>
     <meta name="description" content="Case study of BitsFlow by Grawity, created by Saifullah Siddiqui — a privacy-conscious browser utility workspace running PDF, image, developer, security, and archive tools client-side with React 19, TypeScript, Vite 6, and Tailwind CSS v4.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://saifullahsiddiqui.com/projects/bitsflow">
     <meta name="author" content="Saifullah Siddiqui">
 
@@ -30,7 +31,7 @@
     <link rel="shortcut icon" href="/favicon.ico?v=2">
     <meta name="apple-mobile-web-app-title" content="Saifullah Siddiqui" />
 
-    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons@4.29.2/dist/feather.min.js" defer></script>
     <link rel="stylesheet" href="../assets/css/globalproject.css">
 
     <script type="application/ld+json">
@@ -69,7 +70,7 @@
     <header class="main-header">
         <div class="container">
             <a href="/" class="logo" aria-label="Home — Saifullah Siddiqui">Saifullah Siddiqui</a>
-            <nav class="main-nav" aria-label="Primary">
+            <nav class="main-nav" id="primary-nav" aria-label="Primary">
                 <a href="/about">About</a>
                 <a href="/projects" aria-current="page">Work</a>
                 <a href="/#building">Building</a>
@@ -79,6 +80,9 @@
                 <a href="https://github.com/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a href="https://www.linkedin.com/in/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+                <span></span><span></span>
+            </button>
         </div>
     </header>
 

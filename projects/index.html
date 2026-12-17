@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Projects | Saifullah Siddiqui</title>
-    <meta name="description" content="Full-stack, AI, EdTech, and browser engineering work by Saifullah Siddiqui — including Aivex, Grawity (GIMS &amp; Classroom), BitsFlow, Ventara, and Weather Now.">
+    <meta name="description" content="Full-stack, AI, EdTech, and browser engineering work by Saifullah Siddiqui — including Aivex, Grawity (GIMS, Classroom &amp; ID), BitsFlow, Micro-Marketplace, Ventara, and Weather Now.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://saifullahsiddiqui.com/projects">
     <meta name="author" content="Saifullah Siddiqui">
 
@@ -13,9 +14,17 @@
     <meta property="og:title" content="Projects | Saifullah Siddiqui">
     <meta property="og:description" content="Full-stack, AI, EdTech, and browser engineering work by Saifullah Siddiqui.">
     <meta property="og:image" content="https://saifullahsiddiqui.com/og-image-info.jpg">
+    <meta property="og:image:width" content="617">
+    <meta property="og:image:height" content="617">
     <meta property="og:url" content="https://saifullahsiddiqui.com/projects">
     <meta property="og:site_name" content="Saifullah Siddiqui">
     <meta name="theme-color" content="#050505">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:creator" content="@iamsiddiquisaif">
+    <meta name="twitter:title" content="Projects | Saifullah Siddiqui">
+    <meta name="twitter:description" content="Full-stack, AI, EdTech, and browser engineering work by Saifullah Siddiqui.">
+    <meta name="twitter:image" content="https://saifullahsiddiqui.com/og-image-info.jpg">
 
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
     <link rel="icon" type="image/png" href="/favicon-96x96.png?v=2" sizes="96x96">
@@ -24,7 +33,7 @@
     <link rel="shortcut icon" href="/favicon.ico?v=2">
     <meta name="apple-mobile-web-app-title" content="Saifullah Siddiqui" />
 
-    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons@4.29.2/dist/feather.min.js" defer></script>
     <link rel="stylesheet" href="../assets/css/projects.css">
 
     <script type="application/ld+json">
@@ -35,7 +44,23 @@
           "@type": "CollectionPage",
           "name": "Projects | Saifullah Siddiqui",
           "url": "https://saifullahsiddiqui.com/projects",
-          "about": { "@id": "https://saifullahsiddiqui.com/#person" }
+          "about": { "@id": "https://saifullahsiddiqui.com/#person" },
+          "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Aivex", "url": "https://saifullahsiddiqui.com/projects/aivex" },
+              { "@type": "ListItem", "position": 2, "name": "Grawity Ecosystem", "url": "https://saifullahsiddiqui.com/projects/grawity" },
+              { "@type": "ListItem", "position": 3, "name": "BitsFlow", "url": "https://saifullahsiddiqui.com/projects/bitsflow" },
+              { "@type": "ListItem", "position": 4, "name": "Micro-Marketplace", "url": "https://github.com/siddiqui-saifullah/Micro-Marketplace" },
+              { "@type": "ListItem", "position": 5, "name": "Ventara", "url": "https://saifullahsiddiqui.com/projects/ventara" },
+              { "@type": "ListItem", "position": 6, "name": "Weather Now", "url": "https://saifullahsiddiqui.com/projects/weather-now" },
+              { "@type": "ListItem", "position": 7, "name": "University Finder", "url": "https://saifullahsiddiqui.com/projects/university-finder" },
+              { "@type": "ListItem", "position": 8, "name": "Instagram Profile Viewer", "url": "https://saifullahsiddiqui.com/projects/instagram-profile-viewer" },
+              { "@type": "ListItem", "position": 9, "name": "Simon Says", "url": "https://saifullahsiddiqui.com/projects/symon-say-game" },
+              { "@type": "ListItem", "position": 10, "name": "Tic-Tac-Toe", "url": "https://saifullahsiddiqui.com/projects/tic-tac-toe" },
+              { "@type": "ListItem", "position": 11, "name": "Spotify Clone", "url": "https://saifullahsiddiqui.com/projects/spotify-clone" }
+            ]
+          }
         },
         {
           "@type": "BreadcrumbList",
@@ -56,7 +81,7 @@
     <header class="main-header">
         <div class="container">
             <a href="/" class="logo" aria-label="Home — Saifullah Siddiqui">Saifullah Siddiqui</a>
-            <nav class="main-nav" aria-label="Primary">
+            <nav class="main-nav" id="primary-nav" aria-label="Primary">
                 <a href="/about">About</a>
                 <a href="/projects" aria-current="page">Work</a>
                 <a href="/#building">Building</a>
@@ -66,13 +91,16 @@
                 <a href="https://github.com/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a href="https://www.linkedin.com/in/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+                <span></span><span></span>
+            </button>
         </div>
     </header>
 
     <main class="container" id="main">
         <header class="page-hero">
             <h1>Projects</h1>
-            <p>Selected full-stack, AI, EdTech, and browser engineering work — from a browser-based IDE and connected educational platforms to client-side utility tools.</p>
+            <p>Full-stack, AI, EdTech, and browser engineering work — from a browser-based IDE and multi-tenant educational platforms to client-side utility tools and earlier fundamentals.</p>
         </header>
 
         <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -101,10 +129,10 @@
         <h2 class="group-title">Grawity Ecosystem</h2>
         <div class="ecosystem-grid">
             <article class="ecosystem-card">
-                <span class="card-kicker">Institute Operations</span>
+                <span class="card-kicker">Live Product</span>
                 <h3>GIMS</h3>
                 <p>Grawity Institute Management System — manages everyday administrative operations for coaching institutes and centers including admissions, student profiles, batches, attendance, and fee tracking.</p>
-                <p class="card-stack">Multi-Tenant Web Platform &middot; Operations &amp; Fee Workflows</p>
+                <p class="card-stack">TypeScript &middot; Multi-Tenant Web Platform &middot; Operations</p>
                 <div class="card-buttons">
                     <a href="/projects/grawity" class="btn btn-primary"><i data-feather="file-text"></i> Overview</a>
                     <a href="https://gims.grawity.in/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i data-feather="external-link"></i> Open GIMS</a>
@@ -112,13 +140,24 @@
             </article>
 
             <article class="ecosystem-card">
-                <span class="card-kicker">Learning &amp; Assessment</span>
+                <span class="card-kicker">Live Product</span>
                 <h3>Grawity Classroom</h3>
                 <p>Academic learning management and assessment platform synced directly with GIMS — handling courses, lessons, daily practice, tests, practical assignments, and rubric grading.</p>
                 <p class="card-stack">Synced with GIMS &middot; Assessments &amp; Rubric Grading</p>
                 <div class="card-buttons">
                     <a href="/projects/grawity" class="btn btn-primary"><i data-feather="file-text"></i> Overview</a>
                     <a href="https://classroom.grawity.in/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i data-feather="external-link"></i> Open Classroom</a>
+                </div>
+            </article>
+
+            <article class="ecosystem-card">
+                <span class="card-kicker">Platform Layer</span>
+                <h3>Grawity ID</h3>
+                <p>Central identity service providing single sign-on (SSO) and role-based access control across every product in the Grawity ecosystem.</p>
+                <p class="card-stack">SSO &middot; RBAC &middot; Cross-Product Auth</p>
+                <div class="card-buttons">
+                    <a href="/projects/grawity" class="btn btn-primary"><i data-feather="file-text"></i> Overview</a>
+                    <a href="https://www.grawity.in/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i data-feather="external-link"></i> Grawity</a>
                 </div>
             </article>
         </div>
@@ -136,6 +175,22 @@
                     <div class="card-buttons">
                         <a href="/projects/bitsflow" class="btn btn-primary"><i data-feather="file-text"></i> Case Study</a>
                         <a href="https://github.com/siddiqui-saifullah/bitsflow" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i data-feather="github"></i> Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="card-visual-placeholder" aria-hidden="true">
+                    <span>Micro&#8209;Marketplace</span>
+                    <small>REST API &middot; React client</small>
+                </div>
+                <div class="card-content">
+                    <span class="card-kicker">Full-Stack REST API</span>
+                    <h3>Micro-Marketplace</h3>
+                    <p>Marketplace with a modular Express 5 REST API — JWT auth with bcrypt, product CRUD with Multer image uploads, paginated listings and per-user favorites — paired with a React 19 + Vite client.</p>
+                    <p class="card-stack">React &middot; Vite &middot; Node.js &middot; Express &middot; MongoDB &middot; JWT &middot; Multer</p>
+                    <div class="card-buttons">
+                        <a href="https://github.com/siddiqui-saifullah/Micro-Marketplace" class="btn btn-primary" target="_blank" rel="noopener noreferrer"><i data-feather="github"></i> Code</a>
                     </div>
                 </div>
             </article>
@@ -173,14 +228,89 @@
 
         <aside class="ecosystem-callout">
             <div>
-                <h2>Grawity — Parent Brand &amp; Ecosystem</h2>
-                <p>Founded by Saifullah Siddiqui, <strong>Grawity</strong> builds education technology products (including GIMS, Classroom, and Aivex), browser utilities like <strong>BitsFlow</strong>, and custom client software solutions.</p>
+                <h2>Building: the Grawity platform</h2>
+                <p>Founded by Saifullah Siddiqui, <strong>Grawity</strong> builds multi-tenant software for education institutes in TypeScript, React, Node.js, and MongoDB — including <strong>GIMS</strong>, <strong>Grawity Classroom</strong>, and <strong>Grawity ID</strong> — alongside <strong>Aivex</strong>, <strong>BitsFlow</strong>, and custom client software solutions.</p>
             </div>
             <div class="ecosystem-callout-links">
-                <a href="https://www.grawity.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i data-feather="external-link"></i> Visit Grawity</a>
-                <a href="/projects/grawity" class="btn btn-secondary"><i data-feather="file-text"></i> Ecosystem Overview</a>
+                <a href="https://www.grawity.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i data-feather="external-link"></i> Grawity</a>
+                <a href="https://gims.grawity.in/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i data-feather="external-link"></i> GIMS</a>
+                <a href="https://classroom.grawity.in/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i data-feather="external-link"></i> Classroom</a>
             </div>
         </aside>
+
+        <h2 class="group-title">Early Projects &amp; Fundamentals</h2>
+        <div class="archive-grid">
+
+            <article class="archive-card">
+                <img src="../assets/images/project-university.webp" alt="University Finder search app preview" loading="lazy">
+                <div class="card-content">
+                    <h3>University Finder</h3>
+                    <p>Search application built on API integration to look up universities worldwide by name and country.</p>
+                    <p class="card-stack">JavaScript &middot; REST API</p>
+                    <div class="card-buttons">
+                        <a href="/projects/university-finder" class="btn btn-primary"><i data-feather="file-text"></i> Case Study</a>
+                        <a href="http://saifullahsiddique.gt.tc/UniversityFinder/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i data-feather="external-link"></i> Live</a>
+                        <a href="https://github.com/siddiqui-saifullah/University-Finder" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i data-feather="github"></i> Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="archive-card">
+                <img src="../assets/images/project-instagram.webp" alt="Instagram Profile Viewer preview" loading="lazy">
+                <div class="card-content">
+                    <h3>Instagram Profile Viewer</h3>
+                    <p>Server-side rendered tool using Node.js and EJS to fetch and display public profile data from an external API.</p>
+                    <p class="card-stack">Node.js &middot; Express &middot; EJS</p>
+                    <div class="card-buttons">
+                        <a href="/projects/instagram-profile-viewer" class="btn btn-primary"><i data-feather="file-text"></i> Case Study</a>
+                        <a href="https://instagram-profile-viewer-oubw.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i data-feather="external-link"></i> Live</a>
+                        <a href="https://github.com/siddiqui-saifullah/Instagram-Profile-Viewer/tree/for-source" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i data-feather="github"></i> Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="archive-card">
+                <img src="../assets/images/project-simon.webp" alt="Simon Says game preview" loading="lazy">
+                <div class="card-content">
+                    <h3>Simon Says</h3>
+                    <p>Classic memory game in vanilla JavaScript — DOM manipulation, event handling and game-state logic.</p>
+                    <p class="card-stack">HTML &middot; CSS &middot; JavaScript</p>
+                    <div class="card-buttons">
+                        <a href="/projects/symon-say-game" class="btn btn-primary"><i data-feather="file-text"></i> Case Study</a>
+                        <a href="https://symon-says-six.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i data-feather="external-link"></i> Live</a>
+                        <a href="https://github.com/siddiqui-saifullah/Symon-Says" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i data-feather="github"></i> Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="archive-card">
+                <img src="../assets/images/project-TicTac.webp" alt="Tic-Tac-Toe game board preview" loading="lazy">
+                <div class="card-content">
+                    <h3>Tic-Tac-Toe</h3>
+                    <p>Responsive implementation of the classic game with win detection and a reset option.</p>
+                    <p class="card-stack">HTML &middot; CSS &middot; JavaScript</p>
+                    <div class="card-buttons">
+                        <a href="/projects/tic-tac-toe" class="btn btn-primary"><i data-feather="file-text"></i> Case Study</a>
+                        <a href="https://tic-tac-toe-gamee-one.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i data-feather="external-link"></i> Live</a>
+                        <a href="https://github.com/siddiqui-saifullah/TicTacToe" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i data-feather="github"></i> Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="archive-card">
+                <img src="../assets/images/project-spotify.webp" alt="Spotify UI clone preview" loading="lazy">
+                <div class="card-content">
+                    <h3>Spotify Clone</h3>
+                    <p>Static clone of the Spotify UI, focused on HTML and CSS layout techniques.</p>
+                    <p class="card-stack">HTML &middot; CSS</p>
+                    <div class="card-buttons">
+                        <a href="/projects/spotify-clone" class="btn btn-primary"><i data-feather="file-text"></i> Case Study</a>
+                        <a href="https://spotify-clone-safullah-siddiqui.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i data-feather="external-link"></i> Live</a>
+                        <a href="https://github.com/siddiqui-saifullah/Spotify-clone" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i data-feather="github"></i> Code</a>
+                    </div>
+                </div>
+            </article>
+        </div>
     </main>
 
     <footer class="main-footer">
@@ -193,8 +323,8 @@
                 <nav class="footer-col" aria-label="Explore">
                     <p class="footer-heading">Explore</p>
                     <a href="/about">About</a>
-                    <a href="/projects">Work</a>
-                    <a href="/#building">Building</a>
+                    <a href="/projects">Projects</a>
+                    <a href="/#work">Work</a>
                     <a href="/#contact">Contact</a>
                 </nav>
                 <nav class="footer-col" aria-label="Products &amp; projects">

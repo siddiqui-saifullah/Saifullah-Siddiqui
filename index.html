@@ -5,23 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Saifullah Siddiqui | Full-Stack Developer</title>
-    <meta name="description" content="Saifullah Siddiqui is a full-stack developer building scalable web applications, real-time systems and AI-powered products. Creator of Aivex and BitsFlow; founder of the Grawity ecosystem (GIMS &amp; Classroom).">
+    <meta name="description" content="Saifullah Siddiqui is a full-stack developer (TypeScript, React, Node.js, MongoDB) building scalable web apps, real-time systems and AI-powered products. Creator of Aivex and BitsFlow; building Grawity (GIMS, Classroom &amp; Grawity ID).">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="author" content="Saifullah Siddiqui">
-    <meta name="keywords" content="Saifullah Siddiqui, Full-Stack Developer, MERN Developer, TypeScript, Node.js, React, Aivex, Grawity, GIMS, Grawity Classroom, BitsFlow">
+    <meta name="keywords" content="Saifullah Siddiqui, Saifullah Siddique, Full-Stack Developer, MERN Developer, TypeScript Developer, Node.js Developer, React Developer, Aivex, BitsFlow, Grawity, GIMS, Grawity Classroom">
     <link rel="canonical" href="https://saifullahsiddiqui.com/">
     <meta name="apple-mobile-web-app-title" content="Saifullah Siddiqui" />
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="Saifullah Siddiqui | Full-Stack Developer">
-    <meta property="og:description" content="Full-stack developer building scalable web applications, real-time systems and AI-powered products. Creator of Aivex &amp; BitsFlow; building Grawity (GIMS &amp; Classroom).">
+    <meta property="og:description" content="Full-stack developer building scalable web applications, real-time systems and AI-powered products. Creator of Aivex &amp; BitsFlow; building the Grawity platform.">
     <meta property="og:image" content="https://saifullahsiddiqui.com/og-image-info.jpg">
+    <meta property="og:image:width" content="617">
+    <meta property="og:image:height" content="617">
     <meta property="og:image:alt" content="Saifullah Siddiqui — Full-Stack Developer portfolio">
     <meta property="og:url" content="https://saifullahsiddiqui.com/">
     <meta property="og:site_name" content="Saifullah Siddiqui">
+    <meta property="og:locale" content="en_IN">
 
     <meta name="theme-color" content="#050505">
 
-    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:creator" content="@iamsiddiquisaif">
     <meta name="twitter:title" content="Saifullah Siddiqui | Full-Stack Developer">
     <meta name="twitter:description" content="Full-stack developer building scalable web applications, real-time systems and AI-powered products.">
     <meta name="twitter:image" content="https://saifullahsiddiqui.com/og-image-info.jpg">
@@ -32,7 +37,7 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
     <link rel="shortcut icon" href="/favicon.ico?v=2">
 
-    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons@4.29.2/dist/feather.min.js" defer></script>
     <link rel="preload" href="./assets/css/index.css" as="style">
     <link rel="stylesheet" href="./assets/css/index.css">
 
@@ -52,12 +57,17 @@
           "@type": "Person",
           "@id": "https://saifullahsiddiqui.com/#person",
           "name": "Saifullah Siddiqui",
+          "alternateName": "Saifullah Siddique",
           "url": "https://saifullahsiddiqui.com/",
+          "image": "https://saifullahsiddiqui.com/assets/images/saifullahsiddiqui.webp",
+          "email": "mailto:saifullahshasiddiqui@gmail.com",
           "jobTitle": "Full-Stack Developer",
+          "alumniOf": { "@type": "CollegeOrUniversity", "name": "Jamia Hamdard", "sameAs": "https://www.jamiahamdard.ac.in/" },
           "knowsAbout": [
             "Full-Stack Web Development",
             "TypeScript",
             "MERN Stack",
+            "Multi-tenant SaaS Architecture",
             "Node.js",
             "React",
             "MongoDB",
@@ -69,6 +79,7 @@
           ],
           "sameAs": [
             "https://github.com/siddiqui-saifullah",
+            "https://saifullahsiddiqui.com/about",
             "https://www.linkedin.com/in/siddiqui-saifullah",
             "https://x.com/iamsiddiquisaif",
             "https://instagram.com/hey.itsaif"
@@ -86,7 +97,7 @@
   <header class="main-header">
     <div class="container">
       <a href="/" class="logo" aria-label="Home — Saifullah Siddiqui">Saifullah Siddiqui</a>
-      <nav class="main-nav" aria-label="Primary">
+      <nav class="main-nav" id="primary-nav" aria-label="Primary">
         <a href="#about">About</a>
         <a href="#work">Work</a>
         <a href="#building">Building</a>
@@ -96,6 +107,9 @@
         <a href="https://github.com/siddiqui-saifullah" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
         <a href="https://www.linkedin.com/in/siddiqui-saifullah" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
       </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
     </div>
   </header>
 
@@ -174,30 +188,35 @@
         <p class="section-title">Currently Building</p>
         <div class="building-band">
           <div class="building-lead">
-            <p class="building-kicker">Education Technology &amp; Software Ecosystem</p>
+            <p class="building-kicker">Education Technology &amp; Software Platform</p>
             <h2>Grawity</h2>
-            <p class="building-desc">Practical software built around real educational workflows — connecting institute operations, academic learning, and browser-based engineering tools alongside custom client software solutions.</p>
+            <p class="building-desc">Multi-tenant software built for educational institutes, teachers, and students in TypeScript, React, Node.js, and MongoDB — alongside custom client software solutions.</p>
             <div class="card-actions">
               <a href="https://www.grawity.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Explore Grawity</a>
               <a href="/projects/grawity" class="btn btn-secondary">Ecosystem Overview</a>
             </div>
           </div>
-          <div class="building-products">
-            <div class="building-product">
+          <ul class="building-products">
+            <li class="building-product">
               <p class="building-tag">Live product</p>
               <h3>GIMS</h3>
-              <p>Grawity Institute Management System — everyday administrative operations covering admissions, batches, attendance, and fee tracking.</p>
+              <p>Grawity Institute Management System — admissions, batches, attendance, fee tracking, and everyday institute operations.</p>
               <a href="https://gims.grawity.in/" target="_blank" rel="noopener noreferrer" class="text-link">Open GIMS &rarr;</a>
-            </div>
-            <div class="building-product">
+            </li>
+            <li class="building-product">
               <p class="building-tag">Live product</p>
               <h3>Grawity Classroom</h3>
-              <p>Learning management and assessment platform synced with GIMS — courses, lessons, daily practice, tests, and rubric grading.</p>
+              <p>Courses, lessons, daily practice, tests, and rubric grading synced directly with GIMS.</p>
               <a href="https://classroom.grawity.in/" target="_blank" rel="noopener noreferrer" class="text-link">Open Classroom &rarr;</a>
-            </div>
-          </div>
+            </li>
+            <li class="building-product">
+              <p class="building-tag">Platform</p>
+              <h3>Grawity ID</h3>
+              <p>Central identity — single sign-on and role-based access across every Grawity product.</p>
+            </li>
+          </ul>
         </div>
-        <p class="ecosystem-note">Grawity, GIMS, Grawity Classroom, and BitsFlow operate as connected properties within the Grawity ecosystem.</p>
+        <p class="ecosystem-note">Grawity products and BitsFlow operate as connected properties within the Grawity ecosystem.</p>
       </div>
     </section>
 
@@ -210,7 +229,7 @@
           <li class="project-item" data-image="./assets/images/project-bitsflow.png">
             <div class="project-content">
               <h3><a href="/projects/bitsflow" class="project-title-link">BitsFlow</a></h3>
-              <p>Privacy-conscious browser utility workspace by Grawity — PDF, image, developer, text, archive, security, calculator, and productivity workflows running locally in the browser with no server uploads.</p>
+              <p>Privacy-conscious browser utility workspace by Grawity — client-side PDF, image, developer, text, archive, security, calculator, and productivity workflows running locally inside the browser.</p>
               <p class="project-stack">React 19 &middot; TypeScript &middot; Vite 6 &middot; Tailwind CSS v4 &middot; pdf-lib &middot; PWA</p>
             </div>
             <a href="/projects/bitsflow" class="project-case-study" aria-label="Read the BitsFlow case study">
@@ -234,7 +253,7 @@
           <li class="project-item" data-image="./assets/images/project-weather.webp">
             <div class="project-content">
               <h3><a href="/projects/weather-now" class="project-title-link">Weather Now</a></h3>
-              <p>React single-page weather dashboard featuring browser geolocation and dual-API geocoding + meteorological forecasts built with Vite and Material UI.</p>
+              <p>React single-page app with auto-geolocation and chained geocoding + weather API requests, built on Vite and Material UI.</p>
               <p class="project-stack">React &middot; Vite &middot; Material UI &middot; OpenWeatherMap API</p>
             </div>
             <a href="/projects/weather-now" class="project-case-study" aria-label="Read the Weather Now case study">
@@ -257,15 +276,15 @@
         <div class="focus-grid">
           <div class="focus-category">
             <h3>Full-Stack Web</h3>
-            <p>React, TypeScript, Node.js, Express, MongoDB, REST APIs</p>
+            <p>TypeScript, React, Node.js, Express, MongoDB, REST APIs</p>
           </div>
           <div class="focus-category">
             <h3>Backend &amp; Systems</h3>
-            <p>Authentication, JWT, Redis, WebSockets / Socket.io, multi-tenant architecture</p>
+            <p>Multi-tenant architecture, SSO &amp; JWT auth, Redis, WebSockets / Socket.io, service-to-service APIs</p>
           </div>
           <div class="focus-category">
             <h3>AI &amp; Browser Engines</h3>
-            <p>Gemini API, WebContainers, pdf-lib, Canvas &amp; Web Crypto APIs, PWAs</p>
+            <p>LLM integration (Gemini API), WebContainers, pdf-lib, Canvas &amp; Web Crypto APIs, PWAs</p>
           </div>
           <div class="focus-category">
             <h3>Frontend</h3>
@@ -291,8 +310,8 @@
           <img src="./assets/images/saifullahsiddiqui.webp"
                alt="Saifullah Siddiqui" width="120" height="120" loading="lazy">
           <div>
-            <p>I'm Saifullah Siddiqui, a full-stack developer and founder of Grawity focused on building practical web applications, backend systems, real-time features, and AI-powered tools. I work primarily with TypeScript and the JavaScript / MERN ecosystem, and use Java for DSA and problem solving.</p>
-            <p>Alongside <a href="#aivex">Aivex</a> and <a href="/projects/bitsflow">BitsFlow</a>, I'm building the <a href="#building">Grawity</a> ecosystem — including GIMS and Grawity Classroom.</p>
+            <p>I'm Saifullah Siddiqui, a full-stack developer focused on building practical web applications, backend systems, real-time features and AI-powered tools. I work primarily with TypeScript and the MERN stack, and use Java for DSA and problem solving.</p>
+            <p>I created <a href="#aivex">Aivex</a> and <a href="/projects/bitsflow">BitsFlow</a>, and I'm building <a href="#building">Grawity</a> — GIMS, Grawity Classroom and the shared identity layer that connects them.</p>
             <p><a href="/about" class="text-link">Read the full profile &rarr;</a></p>
           </div>
         </div>
@@ -308,6 +327,10 @@
           <a href="mailto:saifullahshasiddiqui@gmail.com" class="btn btn-primary">Email Me</a>
           <a href="https://www.linkedin.com/in/siddiqui-saifullah" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
         </div>
+        <p class="contact-email">
+          <span>saifullahshasiddiqui@gmail.com</span>
+          <button type="button" class="copy-btn" data-copy="saifullahshasiddiqui@gmail.com" aria-label="Copy email address">Copy</button>
+        </p>
       </div>
     </section>
   </main>
@@ -322,8 +345,8 @@
         <nav class="footer-col" aria-label="Explore">
           <p class="footer-heading">Explore</p>
           <a href="/about">About</a>
-          <a href="/projects">Work</a>
-          <a href="/#building">Building</a>
+          <a href="/projects">Projects</a>
+          <a href="/#work">Work</a>
           <a href="/#contact">Contact</a>
         </nav>
         <nav class="footer-col" aria-label="Products &amp; projects">

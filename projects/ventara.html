@@ -7,6 +7,7 @@
     <!-- SEO Meta Tags -->
     <title>Project Case Study: Ventara | Saifullah Siddiqui</title>
     <meta name="description" content="A deep dive into Ventara, a full-stack Airbnb-inspired platform built by Saifullah Siddiqui with Node.js, Express, MongoDB, and Cloudinary.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://saifullahsiddiqui.com/projects/ventara">
     <meta name="author" content="Saifullah Siddiqui">
 
@@ -34,7 +35,7 @@
     <meta name="apple-mobile-web-app-title" content="Saifullah Siddiqui" />
 
     <!-- Icons -->
-    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons@4.29.2/dist/feather.min.js" defer></script>
 
     <!-- Global and Custom Stylesheets -->
     <link rel="stylesheet" href="../assets/css/globalproject.css">
@@ -81,7 +82,7 @@
     <header class="main-header">
         <div class="container">
             <a href="/" class="logo" aria-label="Home — Saifullah Siddiqui">Saifullah Siddiqui</a>
-            <nav class="main-nav" aria-label="Primary">
+            <nav class="main-nav" id="primary-nav" aria-label="Primary">
                 <a href="/about">About</a>
                 <a href="/projects" aria-current="page">Work</a>
                 <a href="/#building">Building</a>
@@ -91,6 +92,9 @@
                 <a href="https://github.com/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a href="https://www.linkedin.com/in/siddiqui-saifullah" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+                <span></span><span></span>
+            </button>
         </div>
     </header>
 
