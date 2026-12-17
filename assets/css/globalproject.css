@@ -245,9 +245,6 @@ code {
 .project-image-container img {
     width: 100%;
     height: auto;
-    max-height: 540px;
-    object-fit: contain;
-    background-color: #0a0c0d;
     border-radius: 1rem;
     border: 1px solid var(--border-color);
 }
