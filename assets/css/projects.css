@@ -192,7 +192,7 @@ main.container {
 /* Projects Grid & Cards */
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.75rem;
 }
 
@@ -212,8 +212,11 @@ main.container {
 
 .project-card img {
     width: 100%;
+    height: auto;
     aspect-ratio: 16 / 9;
-    object-fit: cover;
+    object-fit: contain;
+    object-position: center;
+    background-color: #0a0c0d;
     border-bottom: 1px solid var(--border-color);
 }
 
@@ -283,13 +286,21 @@ main.container {
 }
 @media (min-width: 820px) {
     .project-card.is-flagship {
-        flex-direction: row;
+        display: grid;
+        grid-template-columns: 1.05fr 1fr;
+        align-items: center;
+        gap: 2rem;
+        padding: 1.5rem;
     }
     .project-card.is-flagship img {
-        width: 46%;
-        aspect-ratio: auto;
-        border-bottom: none;
-        border-right: 1px solid var(--border-color);
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+        border: 1px solid var(--border-color);
+        border-radius: 0.75rem;
+    }
+    .project-card.is-flagship .card-content {
+        padding: 0.25rem 0;
     }
 }
 
@@ -327,7 +338,7 @@ main.container {
 /* Early / foundational archive section at bottom */
 .archive-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.25rem;
 }
 .archive-card {
@@ -342,6 +353,7 @@ main.container {
 .archive-card:hover { border-color: var(--border-strong); }
 .archive-card img {
     width: 100%;
+    height: auto;
     aspect-ratio: 16 / 9;
     object-fit: cover;
     border-bottom: 1px solid var(--border-color);
@@ -477,6 +489,7 @@ main.container {
 
 @media (max-width: 1000px) {
     .footer-grid { grid-template-columns: 1fr 1fr; }
+    .archive-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 860px) {
     .header-external { border-left: none; padding-left: 0; margin-left: auto; }
@@ -521,6 +534,8 @@ main.container {
 @media (max-width: 768px) {
     .container { padding: 0 1.25rem; }
     .main-nav { padding-left: 1.25rem; padding-right: 1.25rem; }
+    .projects-grid,
+    .archive-grid { grid-template-columns: 1fr; }
     .footer-grid { grid-template-columns: 1fr; gap: 1.75rem; }
     .footer-bottom { flex-direction: column; }
 }
